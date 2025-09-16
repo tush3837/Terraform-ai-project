@@ -1,0 +1,27 @@
+# Copy this file to terraform.tfvars and update the values
+
+# AWS Configuration
+aws_region = "us-west-2"
+project_name = "my-terraform-project"
+
+# VPC Configuration
+vpc_cidr = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+
+# EC2 Configuration
+ami_id = "ami-0c02fb55956c7d316"  # Ubuntu 22.04 LTS in us-west-2
+instance_type = "t2.micro"
+
+# REQUIRED: Replace with your actual public key
+public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC... your-public-key-here"
+
+# REQUIRED: Replace with a globally unique bucket name
+s3_bucket_name = "my-unique-terraform-bucket-12345"
+
+# Optional: Custom tags
+tags = {
+  Environment = "dev"
+  Project     = "my-terraform-project"
+  ManagedBy   = "terraform"
+  Owner       = "your-name"
+}
